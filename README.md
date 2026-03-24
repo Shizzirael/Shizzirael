@@ -6,7 +6,7 @@ I'm a Computer Science student from Italy. I take pictures, study philosophy, an
 
 ### 👩‍💻 About Me
 * 🎓 First-year CS student at the University of Salerno.
-* 🏆 Winner of the **Asimov Prize 2024** for science communication ([Watch my talk here!]([https://youtu.be/vInnbu7vzlA](https://www.youtube.com/watch?v=vInnbu7vzlA))).
+* 🏆 Winner of the **Asimov Prize 2024** for science communication [![Intervento Premio Asimov](https://img.youtube.com/vi/vInnbu7vzlA/0.jpg)](https://www.youtube.com/watch?v=vInnbu7vzlA).
 * 🔧 Hardware nerd: I love assembling, fixing, and troubleshooting any type of tech.
 * 📚 Big fan of philosophy and photography, still studying both.
 
